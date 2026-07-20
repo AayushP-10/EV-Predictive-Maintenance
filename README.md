@@ -585,10 +585,3 @@ Completing this project helped me gain hands-on experience with:
 - Communicating model limitations and operational recommendations
 - Understanding how data engineering, analytics, and AI can support predictive maintenance.
 
----
-
-## License
-
-Review and preserve the license and copyright terms from any source project or code used in this implementation.
-
-Dataset use remains subject to the terms provided by the original Kaggle publisher.
