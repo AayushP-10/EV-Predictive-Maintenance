@@ -1,38 +1,8 @@
 # EV Predictive Maintenance
 
-![Snowflake](https://img.shields.io/badge/Data%20Platform-Snowflake-blue.svg)
-![Snowflake Cortex](https://img.shields.io/badge/AI-Snowflake%20Cortex-purple.svg)
-![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
-![SQL](https://img.shields.io/badge/Language-SQL-orange.svg)
-![Streamlit](https://img.shields.io/badge/Application-Streamlit-red.svg)
-
 EV Predictive Maintenance is a Snowflake-based data and AI application for monitoring electric-vehicle telemetry, identifying abnormal operating conditions, estimating failure risk, and generating maintenance recommendations.
 
 The system processes battery, motor, and vehicle-usage signals to calculate explainable health metrics, classify maintenance risk, estimate remaining useful life, and provide natural-language insights through Snowflake Cortex AI. The results are presented through an interactive Streamlit dashboard for fleet and maintenance teams.
-
-> **Project attribution:** This repository documents my completed hands-on implementation of the open-source [Snowflake EV Predictive Maintenance](https://github.com/vmgit0/Snowflake-EV-Predictive-Maintenance) project. I completed the workflow to understand Snowflake data modeling, telemetry analytics, predictive-maintenance logic, Cortex AI integration, and Streamlit application development.
-
----
-
-## Table of Contents
-
-- [Project Overview](#project-overview)
-- [Business Problem](#business-problem)
-- [Solution Architecture](#solution-architecture)
-- [Core Capabilities](#core-capabilities)
-- [Technology Stack](#technology-stack)
-- [Dataset](#dataset)
-- [Data Workflow](#data-workflow)
-- [Vehicle Health Metrics](#vehicle-health-metrics)
-- [Failure-Risk Assessment](#failure-risk-assessment)
-- [Snowflake Cortex AI](#snowflake-cortex-ai)
-- [Streamlit Dashboard](#streamlit-dashboard)
-- [Results](#results)
-- [Business Value](#business-value)
-- [Project Limitations](#project-limitations)
-- [Potential Enhancements](#potential-enhancements)
-- [What I Learned](#what-i-learned)
-- [Acknowledgements](#acknowledgements)
 
 ---
 
@@ -613,25 +583,7 @@ Completing this project helped me gain hands-on experience with:
 - Connecting Streamlit to an active Snowflake session
 - Designing a dashboard for technical and non-technical users
 - Communicating model limitations and operational recommendations
-- Understanding how data engineering, analytics, and AI can support predictive maintenance
-
----
-
-## Project Status
-
-This repository represents a completed portfolio implementation of the EV predictive-maintenance workflow.
-
-The project is intended to demonstrate Snowflake, SQL, Cortex AI, telemetry analysis, predictive-maintenance concepts, and Streamlit application development.
-
-Additional model validation, streaming infrastructure, data-quality monitoring, security controls, and production testing would be required before using the system for operational fleet-maintenance decisions.
-
----
-
-## Acknowledgements
-
-This project uses the [EV IoT Predictive Maintenance Dataset](https://www.kaggle.com/datasets/datasetengineer/eviot-predictivemaint-dataset/data) from Kaggle.
-
-The implementation was inspired by the open-source [Snowflake EV Predictive Maintenance](https://github.com/vmgit0/Snowflake-EV-Predictive-Maintenance) project. Credit remains with the original creator for the underlying project concept and reference implementation.
+- Understanding how data engineering, analytics, and AI can support predictive maintenance.
 
 ---
 
